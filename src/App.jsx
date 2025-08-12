@@ -1,14 +1,14 @@
-import Bienvenidos from "./components/Bienvenidos"
-
+import Bienvenidos from "./components/Bienvenidos";
+import TeoriaComponentes from "./components/TeoriaComponentes";
 
 function App() {
-
   return (
-  <>
-    <h1>Hola mundo</h1>
-    <Bienvenidos></Bienvenidos>
-  </> 
-  )
+    <main className="container my-5" >
+      <h1>Hola mundo</h1>
+      <Bienvenidos></Bienvenidos>
+      <TeoriaComponentes/>
+    </main>
+  );
 }
 
-export default App
+export default App;
