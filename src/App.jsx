@@ -1,5 +1,6 @@
 import Bienvenidos from "./components/Bienvenidos";
 import TeoriaComponentes from "./components/TeoriaComponentes";
+import Contador from "./components/Contador";
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
       <h1>Hola mundo</h1>
       <Bienvenidos></Bienvenidos>
       <TeoriaComponentes comision = 'Web 13' modulo={modulo}/>
+      <Contador/>
     </main>
   );
 }
