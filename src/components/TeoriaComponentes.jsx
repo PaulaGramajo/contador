@@ -1,4 +1,4 @@
-const TeoriaComponentes = (props) => {
+const TeoriaComponentes = ({comision, modulo}) => {
   return (
     <section>
       <h2>Componentes de react</h2>
@@ -7,8 +7,8 @@ const TeoriaComponentes = (props) => {
         que las propiedades son datos que se pasan de un componente padre a un componente hijo. Al combinar estos elementos, React permite la creación de interfaced interactivas, donde los cambios en los datos se reflejan automáticamente en la interfaz de usuario.
       </p>
 
-      <div class="alert alert-primary" role="alert">
-        Comisión: {props.comision} Módulo --- 
+      <div className="alert alert-primary" role="alert">
+        Comisión: {comision} Módulo: {modulo} 
       </div>
     </section>
   );
